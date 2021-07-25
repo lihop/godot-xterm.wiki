@@ -1,1 +1,6 @@
-Welcome to the godot-xterm wiki!
+### Setup
+- [Installation](Installation)
+- [Building from Source](Building-from-Source)
+### API
+- [Pseudoterminal](Pseudoterminal)
+- [Terminal](Terminal)
