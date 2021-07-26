@@ -1,4 +1,6 @@
-Installation of GodotXterm consists of two steps:
+GodotXterm can be installed from the Godot Asset Library: <https://godotengine.org/asset-library/asset/1007>.
+
+Alternatively, GodotXterm can be installed in two steps:
 1. Add the [`addons/godot_xterm`](/addons/godot_xterm) directory to the `addons` directory of your Godot project.
 2. Install GDNative binaries into `addons/godot_xterm/native/bin`.
 
