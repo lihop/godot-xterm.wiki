@@ -13,4 +13,4 @@ After this your `addons/godot_xterm/native/bin` directory should contain the fol
 - `libgodot-xterm.windows.64.dll`
 
 Debug builds are also available on the [Releases](https://github.com/lihop/godot-xterm/releases) page if required.
-If you prefer to compile the binaries yourself or what to modify the GDNative libraries see the section on [Building from Source](Building-from-Source).
+If you prefer to compile the binaries yourself or want to modify the GDNative libraries see the section on [Building from Source](Building-from-Source).
